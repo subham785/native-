@@ -1,0 +1,67 @@
+/* HISTORY PAGE */
+
+.history-section{
+    padding: 80px 10%;
+}
+
+.timeline{
+    margin-top: 50px;
+    border-left: 4px solid #0077ff;
+    padding-left: 30px;
+}
+
+.timeline-box{
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.timeline-box::before{
+    content: "";
+    position: absolute;
+    left: -38px;
+    top: 5px;
+    width: 18px;
+    height: 18px;
+    background: #0077ff;
+    border-radius: 50%;
+    border: 3px solid #fff;
+}
+
+.timeline-box h3{
+    font-size: 24px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.timeline-box p{
+    color: #555;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* HOVER EFFECT */
+.timeline-box:hover h3{
+    color: #0077ff;
+    transition: 0.3s;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .history-section{
+        padding: 60px 5%;
+    }
+
+    .timeline{
+        padding-left: 20px;
+    }
+
+    .timeline-box::before{
+        left: -30px;
+    }
+
+    .timeline-box h3{
+        font-size: 20px;
+    }
+
+}

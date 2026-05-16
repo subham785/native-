@@ -1,0 +1,116 @@
+/* HERO SECTION */
+
+.hero {
+    height: 90vh;
+
+    /* FINAL FIXED BACKGROUND */
+    background: linear-gradient(rgba(0, 0, 0, 0.621), rgba(203, 140, 140, 0.5)),
+                url("../assets/bargarh.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* HERO TEXT */
+
+.hero-content h1 {
+    font-size: 50px;
+    color: white;
+}
+
+.hero-content p {
+    color: #ddd;
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background: #0077ff;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #005ed9;
+}
+/* ABOUT PREVIEW */
+
+.home-about{
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.home-about h2{
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.home-about p{
+    max-width: 700px;
+    margin: auto;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* FEATURES */
+
+.features{
+    display: flex;
+    gap: 30px;
+    padding: 60px 10%;
+    flex-wrap: wrap;
+}
+
+.feature-box{
+    flex: 1;
+    min-width: 250px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.feature-box:hover{
+    transform: translateY(-10px);
+}
+
+/* CTA */
+
+.cta{
+    text-align: center;
+    padding: 80px 10%;
+    background: #0077ff;
+    color: rgb(201, 57, 25);
+}
+
+.cta h2{
+    margin-bottom: 20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero-content h1{
+        font-size: 32px;
+    }
+
+    .features{
+        flex-direction: column;
+    }
+
+}

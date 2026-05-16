@@ -1,0 +1,106 @@
+/* =========================
+   ABOUT PAGE
+========================== */
+
+.about-section{
+    padding: 200px 10% 50px;
+    text-align: center;
+}
+
+/* TITLE */
+.section-title h2{
+    font-size: 38px;
+    color: rgb(172, 214, 215);
+    margin-bottom: 10px;
+}
+
+.section-title p{
+    max-width: 700px;
+    margin: auto;
+    color: #d4b8b8;
+    line-height: 1.8;
+}
+
+/* =========================
+   PLACE SECTION
+========================== */
+
+.place-section{
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+/* REVERSE */
+.place-section.reverse{
+    flex-direction: row-reverse;
+}
+
+/* IMAGE */
+.place-image{
+    flex: 1;
+}
+
+.place-image img{
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(219, 169, 169, 0.15);
+    transition: 0.4s;
+}
+
+.place-image img:hover{
+    transform: scale(1.05);
+}
+
+/* CONTENT */
+.place-content{
+    flex: 1;
+}
+
+.place-content h2{
+    font-size: 34px;
+    margin-bottom: 20px;
+    color: #7c2e2e;
+}
+
+.place-content p{
+    font-size: 17px;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* =========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    .about-section{
+        padding: 70px 5% 30px;
+    }
+
+    .place-section{
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 5%;
+        gap: 30px;
+    }
+
+    .place-section.reverse{
+        flex-direction: column;
+    }
+
+    .place-image img{
+        height: 450px;
+    }
+
+    .place-content h2{
+        font-size: 26px;
+    }
+
+}
